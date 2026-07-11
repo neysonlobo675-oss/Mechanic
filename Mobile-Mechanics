@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Swaps Mobile Wrench | Mobile Mechanic Los Angeles</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
+    url("https://images.unsplash.com/photo-1487754180451-c456f719a1fc") center/cover;
+}
+
+header h1{
+    font-size:55px;
+    color:#ff4d00;
+}
+
+header h2{
+    margin:20px 0;
+    font-size:28px;
+}
+
+header p{
+    font-size:22px;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    margin:10px;
+    background:#ff4d00;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:white;
+    color:#111;
+}
+
+
+section{
+    padding:60px 10%;
+}
+
+
+h2.section-title{
+    text-align:center;
+    font-size:35px;
+    margin-bottom:40px;
+    color:#ff4d00;
+}
+
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+
+.card{
+    background:#222;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+}
+
+
+.card h3{
+    color:#ff4d00;
+    margin-bottom:15px;
+}
+
+
+.list{
+    text-align:center;
+    line-height:2;
+    font-size:20px;
+}
+
+
+.contact{
+    background:#222;
+}
+
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+
+input,textarea,select{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+}
+
+
+textarea{
+    height:120px;
+}
+
+
+button{
+    width:100%;
+    padding:15px;
+    background:#ff4d00;
+    color:white;
+    border:none;
+    font-size:18px;
+    cursor:pointer;
+}
+
+
+button:hover{
+    background:white;
+    color:black;
+}
+
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:black;
+}
+
+
+footer span{
+    color:#ff4d00;
+}
+
+
+@media(max-width:600px){
+
+header h1{
+    font-size:38px;
+}
+
+header h2{
+    font-size:22px;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>SWAPS MOBILE WRENCH</h1>
+
+<h2>Mobile Mechanic Serving Los Angeles County</h2>
+
+<p>Fast • Honest • Reliable</p>
+
+
+<div class="buttons">
+
+<a class="btn" href="#contact">
+Request Service
+</a>
+
+<a class="btn" href="tel:YOURNUMBER">
+Call Now
+</a>
+
+</div>
+
+
+</header>
+
+
+
+<section>
+
+<h2 class="section-title">
+Why Choose Swaps Mobile Wrench?
+</h2>
+
+
+<div class="cards">
+
+<div class="card">
+<h3>🚗 We Come To You</h3>
+<p>Professional repairs at your location.</p>
+</div>
+
+
+<div class="card">
+<h3>💰 Affordable Pricing</h3>
+<p>Fair prices without dealership costs.</p>
+</div>
+
+
+<div class="card">
+<h3>🔧 Quality Repairs</h3>
+<p>Reliable service you can trust.</p>
+</div>
+
+
+<div class="card">
+<h3>⭐ Honest Service</h3>
+<p>No unnecessary repairs.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<section>
+
+<h2 class="section-title">
+Our Services
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+<h3>Oil Changes</h3>
+<p>Routine oil and filter changes.</p>
+</div>
+
+
+<div class="card">
+<h3>Brake Repair</h3>
+<p>Pads, rotors, and inspections.</p>
+</div>
+
+
+<div class="card">
+<h3>Battery Replacement</h3>
+<p>Battery testing and installation.</p>
+</div>
+
+
+<div class="card">
+<h3>Alternators</h3>
+<p>Charging system diagnostics.</p>
+</div>
+
+
+<div class="card">
+<h3>Starters</h3>
+<p>Starter replacement.</p>
+</div>
+
+
+<div class="card">
+<h3>Diagnostics</h3>
+<p>Check engine light diagnostics.</p>
+</div>
+
+
+<div class="card">
+<h3>Suspension</h3>
+<p>Shocks, struts and repairs.</p>
+</div>
+
+
+<div class="card">
+<h3>Engine Swaps</h3>
+<p>Engine replacement and installation.</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<section>
+
+<h2 class="section-title">
+Serving Areas
+</h2>
+
+
+<div class="list">
+
+Los Angeles<br>
+Compton<br>
+Long Beach<br>
+Downey<br>
+South Gate<br>
+Bell<br>
+Lynwood<br>
+Carson<br>
+Paramount<br>
+Huntington Park<br>
+Inglewood
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="contact" id="contact">
+
+
+<h2 class="section-title">
+Request Service
+</h2>
+
+
+<form>
+
+
+<input type="text" placeholder="Name">
+
+
+<input type="tel" placeholder="Phone Number">
+
+
+<input type="text" placeholder="Vehicle">
+
+
+<input type="text" placeholder="Service Needed">
+
+
+<input type="text" placeholder="City">
+
+
+<textarea placeholder="Message"></textarea>
+
+
+<button>
+Send Request
+</button>
+
+
+</form>
+
+
+</section>
+
+
+
+
+<footer>
+
+<p>
+Call Today:
+<span>(Your Phone Number)</span>
+</p>
+
+<p>
+© 2026 Swaps Mobile Wrench
+</p>
+
+</footer>
+
+
+
+</body>
+</html>
